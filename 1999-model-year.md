@@ -4,6 +4,8 @@ Packet format:
 
 ![image](https://github.com/user-attachments/assets/87d9eac4-d09b-4dad-bee8-34537f02b43c)
 
+Checksum calculation is simply the summation of all bytes, excluding the checksum itself, and taking the 0xFF-masked value of the result.
+
 ```
 > 0100
 486B104100BE3EB810C8
